@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BranchQuest | Route checks</title>
+    <link rel="icon" href="../mark.svg" />
+    <link rel="stylesheet" href="../story.css" />
+    <link rel="stylesheet" href="map.css" />
+    <script type="module" src="routes.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <a href="../" class="brand"><img width="36" height="36" alt="" src="../mark.svg" />BranchQuest</a>
+      <nav><a id="return" href="../"></a><button id="lang">中文</button></nav>
+    </header>
+    <article>
+      <div class="intro">
+        <h1></h1>
+        <p id="lead"></p>
+      </div>
+      <div id="stats"></div>
+      <div class="layout">
+        <section id="choices"></section>
+        <section id="map">
+          <div id="graph"></div>
+          <div id="detail"></div>
+        </section>
+      </div>
+      <section class="demo">
+        <h2></h2>
+        <p id="explain"></p>
+        <button id="fault"></button><output id="trace"></output>
+      </section>
+      <p id="scope"></p>
+    </article>
+    <footer>
+      <a href="https://github.com/samuelnnorto-crypto/branchquest/blob/main/tests/routes.test.mjs"
+        >Node.js tests ↗</a
+      ><a href="https://github.com/samuelnnorto-crypto/branchquest/blob/main/story.mjs">story.mjs ↗</a>
+    </footer>
+  </body>
+</html>

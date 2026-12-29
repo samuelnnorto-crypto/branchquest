@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#061e2e" />
+    <meta
+      name="description"
+      content="A letter from a drowned street, two mechanical puzzles and four endings. Play in English or Chinese."
+    />
+    <title>BranchQuest | The Last Ferry</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="story.css" />
+    <script type="module" src="play.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><img alt="" src="mark.svg" width="42" height="42" />BranchQuest</div>
+      <nav>
+        <button id="sound" aria-pressed="false"></button><button id="book"></button
+        ><button id="lang">中文</button>
+      </nav>
+    </header>
+    <main>
+      <div id="scene">
+        <div id="world">
+          <div id="painting"></div>
+          <div id="markers"></div>
+        </div>
+        <span id="location"></span>
+      </div>
+      <section class="page">
+        <div class="spine"></div>
+        <div id="panel"></div>
+        <div id="bottom">
+          <div id="kit"></div>
+          <button id="undo"></button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div><span id="save"></span><button id="restart"></button></div>
+      <div>
+        <a href="docs/routes.html" id="routes"></a
+        ><a href="https://github.com/samuelnnorto-crypto/branchquest">GitHub ↗</a>
+      </div>
+    </footer>
+    <dialog id="dialog">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <section></section>
+    </dialog>
+    <noscript>Enable JavaScript to set sail.</noscript>
+  </body>
+</html>
